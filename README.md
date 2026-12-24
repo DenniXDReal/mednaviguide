@@ -2,4 +2,4 @@
 
 Singapore clinic finder with 851 places to search.
 
-Open it: https://dennixdreal.github.io/mednaviguide/
+Open it: https://mednaviguide.dennixd.org/
